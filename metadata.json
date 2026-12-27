@@ -1,0 +1,6 @@
+{
+  "name": "CreatorMate AI",
+  "description": "Premium dark navy and purple content creator studio featuring Story Generator, Script Writer, Scene Planner, Thumbnail Maker, YouTube SEO Studio, and Idea Generator with local project history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
